@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Import Eventbrite Events 1.8.4\n"
+"Project-Id-Version: Import Eventbrite Events 1.8.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/import-eventbrite-events\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T12:42:36+00:00\n"
+"POT-Creation-Date: 2026-11-27T06:43:20+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: import-eventbrite-events\n"
@@ -51,7 +51,7 @@ msgid "Setting"
 msgstr ""
 
 #: import-eventbrite-events.php:274
-#: includes/class-import-eventbrite-events-common.php:1744
+#: includes/class-import-eventbrite-events-common.php:1764
 msgid "Docs"
 msgstr ""
 
@@ -153,7 +153,7 @@ msgid "Display Eventbrite events directly on your website no import, no authoriz
 msgstr ""
 
 #: includes/class-import-eventbrite-events-admin.php:124
-#: includes/class-import-eventbrite-events-common.php:1089
+#: includes/class-import-eventbrite-events-common.php:1109
 #: templates/admin/iee-dashboard.php:71
 msgid "Upgrade to PRO"
 msgstr ""
@@ -279,7 +279,7 @@ msgid "Eventbrite Import"
 msgstr ""
 
 #: includes/class-import-eventbrite-events-admin.php:318
-#: includes/class-import-eventbrite-events-common.php:1712
+#: includes/class-import-eventbrite-events-common.php:1732
 msgid "Dashboard"
 msgstr ""
 
@@ -310,7 +310,7 @@ msgid "Shortcodes"
 msgstr ""
 
 #: includes/class-import-eventbrite-events-admin.php:344
-#: includes/class-import-eventbrite-events-common.php:1742
+#: includes/class-import-eventbrite-events-common.php:1762
 msgid "Support"
 msgstr ""
 
@@ -319,7 +319,7 @@ msgid "Wizard"
 msgstr ""
 
 #: includes/class-import-eventbrite-events-admin.php:460
-#: includes/class-import-eventbrite-events-list-table.php:678
+#: includes/class-import-eventbrite-events-list-table.php:679
 msgid "Import"
 msgstr ""
 
@@ -472,101 +472,105 @@ msgstr ""
 msgid "Something went wrong when insert url."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-admin.php:834
+#: includes/class-import-eventbrite-events-admin.php:825
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/class-import-eventbrite-events-admin.php:840
 msgid "Event"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-admin.php:835
+#: includes/class-import-eventbrite-events-admin.php:841
 msgid "Created/Updated"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-admin.php:836
+#: includes/class-import-eventbrite-events-admin.php:842
 #: includes/class-import-eventbrite-events-list-table.php:232
-#: includes/class-import-eventbrite-events-list-table.php:682
-#: includes/class-import-eventbrite-events-list-table.php:857
+#: includes/class-import-eventbrite-events-list-table.php:683
+#: includes/class-import-eventbrite-events-list-table.php:858
 msgid "Action"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-admin.php:861
+#: includes/class-import-eventbrite-events-admin.php:867
 #: includes/class-import-eventbrite-events-list-table.php:79
 #: includes/iee-action-scheduler/action-scheduler/classes/data-stores/ActionScheduler_wpPostStore_PostTypeRegistrar.php:42
 msgid "Edit"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-admin.php:877
-#: includes/class-import-eventbrite-events-admin.php:884
+#: includes/class-import-eventbrite-events-admin.php:883
+#: includes/class-import-eventbrite-events-admin.php:890
 msgid "No data found"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:91
+#: includes/class-import-eventbrite-events-common.php:111
 msgid "Import into"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:110
+#: includes/class-import-eventbrite-events-common.php:130
 msgid "Event Categories for Event Import"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:117
+#: includes/class-import-eventbrite-events-common.php:137
 msgid "These categories are assign to imported event."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:237
+#: includes/class-import-eventbrite-events-common.php:257
 msgid "The Events Calendar"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:242
+#: includes/class-import-eventbrite-events-common.php:262
 msgid "Events Manager"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:247
+#: includes/class-import-eventbrite-events-common.php:267
 msgid "Event Organiser"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:252
+#: includes/class-import-eventbrite-events-common.php:272
 msgid "EventON"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:257
+#: includes/class-import-eventbrite-events-common.php:277
 msgid "EventPrime"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:262
+#: includes/class-import-eventbrite-events-common.php:282
 msgid "All in one Event Calendar"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:267
+#: includes/class-import-eventbrite-events-common.php:287
 msgid "My Calendar"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:272
+#: includes/class-import-eventbrite-events-common.php:292
 msgid "Event Espresso (EE4)"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:277
+#: includes/class-import-eventbrite-events-common.php:297
 msgid "Easy Events Calendar"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:283
+#: includes/class-import-eventbrite-events-common.php:303
 #: includes/class-import-eventbrite-events-cpt.php:122
 #: includes/class-import-eventbrite-events-cpt.php:126
 msgid "Eventbrite Events"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:407
+#: includes/class-import-eventbrite-events-common.php:427
 msgid "Invalid image URL"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:778
+#: includes/class-import-eventbrite-events-common.php:798
 msgid "Your current \"Import Eventbrite Pro\" add-on is not compatible with the Free plugin. Please Upgrade Pro latest to work event importing Flawlessly."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:820
+#: includes/class-import-eventbrite-events-common.php:840
 msgid "Event(s) are imported successfully."
 msgstr ""
 
 #. translators: %d: Number of events created.
 #. translators: %d: Number of events Created.
-#: includes/class-import-eventbrite-events-common.php:823
+#: includes/class-import-eventbrite-events-common.php:843
 #: includes/class-import-eventbrite-events-list-table.php:178
 #: includes/class-import-eventbrite-events-list-table.php:402
 #: includes/class-import-eventbrite-events-list-table.php:607
@@ -575,7 +579,7 @@ msgid "%d Created"
 msgstr ""
 
 #. translators: %d: Number of events Updated.
-#: includes/class-import-eventbrite-events-common.php:827
+#: includes/class-import-eventbrite-events-common.php:847
 #: includes/class-import-eventbrite-events-list-table.php:182
 #: includes/class-import-eventbrite-events-list-table.php:406
 #: includes/class-import-eventbrite-events-list-table.php:611
@@ -584,147 +588,147 @@ msgid "%d Updated"
 msgstr ""
 
 #. translators: %d: Number of events Skipped.
-#: includes/class-import-eventbrite-events-common.php:831
+#: includes/class-import-eventbrite-events-common.php:851
 #, php-format
 msgid "%d Skipped (Already exists)"
 msgstr ""
 
 #. translators: %d: Number of events Skipped.
-#: includes/class-import-eventbrite-events-common.php:835
+#: includes/class-import-eventbrite-events-common.php:855
 #, php-format
 msgid "%d Skipped (Already exists in Trash )"
 msgstr ""
 
 #. translators: %d: Number of events error.
-#: includes/class-import-eventbrite-events-common.php:839
+#: includes/class-import-eventbrite-events-common.php:859
 #, php-format
 msgid "%d "
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:904
+#: includes/class-import-eventbrite-events-common.php:924
 msgid "Once Hourly"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:907
+#: includes/class-import-eventbrite-events-common.php:927
 msgid "Twice Daily"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:910
+#: includes/class-import-eventbrite-events-common.php:930
 msgid "Once Daily"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:913
+#: includes/class-import-eventbrite-events-common.php:933
 msgid "Once Weekly"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:916
+#: includes/class-import-eventbrite-events-common.php:936
 msgid "Once a Month"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:931
+#: includes/class-import-eventbrite-events-common.php:951
 msgid "One-time Import"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:933
+#: includes/class-import-eventbrite-events-common.php:953
 msgid "Scheduled Import"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:988
+#: includes/class-import-eventbrite-events-common.php:1008
 #: includes/iee-action-scheduler/action-scheduler/classes/ActionScheduler_AdminView.php:304
 #: includes/iee-action-scheduler/action-scheduler/classes/ActionScheduler_ListTable.php:100
 msgid "Status"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:993
+#: includes/class-import-eventbrite-events-common.php:1013
 #: templates/admin/import-eventbrite-events-ical-export.php:64
 msgid "Published"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:996
+#: includes/class-import-eventbrite-events-common.php:1016
 #: includes/iee-action-scheduler/action-scheduler/classes/abstracts/ActionScheduler_Store.php:459
 #: templates/admin/import-eventbrite-events-ical-export.php:67
 msgid "Pending"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:999
+#: includes/class-import-eventbrite-events-common.php:1019
 #: templates/admin/import-eventbrite-events-ical-export.php:66
 msgid "Draft"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1089
+#: includes/class-import-eventbrite-events-common.php:1109
 msgid "Available in Pro version."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1366
+#: includes/class-import-eventbrite-events-common.php:1386
 msgid "Scheduled import deleted successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1370
-#: includes/class-import-eventbrite-events-common.php:1394
+#: includes/class-import-eventbrite-events-common.php:1390
+#: includes/class-import-eventbrite-events-common.php:1414
 msgid "Scheduled imports are deleted successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1374
+#: includes/class-import-eventbrite-events-common.php:1394
 msgid "Scheduled import has been run successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1378
+#: includes/class-import-eventbrite-events-common.php:1398
 msgid "Import history deleted successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1382
+#: includes/class-import-eventbrite-events-common.php:1402
 msgid "Import histories are deleted successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1386
+#: includes/class-import-eventbrite-events-common.php:1406
 msgid "Update has been finish successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1390
+#: includes/class-import-eventbrite-events-common.php:1410
 msgid "Scheduled import has been updated successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1580
+#: includes/class-import-eventbrite-events-common.php:1600
 msgid "Import settings has been saved successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1598
+#: includes/class-import-eventbrite-events-common.php:1618
 msgid "Appearance settings has been saved successfully."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1600
+#: includes/class-import-eventbrite-events-common.php:1620
 msgid "There are no changes in the appearance settings."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1692
+#: includes/class-import-eventbrite-events-common.php:1712
 msgid "WP Bulk Delete"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1693
+#: includes/class-import-eventbrite-events-common.php:1713
 msgid "WP Event Aggregator"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1694
+#: includes/class-import-eventbrite-events-common.php:1714
 msgid "Import Social Events"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1695
+#: includes/class-import-eventbrite-events-common.php:1715
 msgid "Import Meetup Events"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1696
+#: includes/class-import-eventbrite-events-common.php:1716
 msgid "Event Schema / Structured Data"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1697
+#: includes/class-import-eventbrite-events-common.php:1717
 msgid "WP Smart Import : Import any XML File to WordPress"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1740
+#: includes/class-import-eventbrite-events-common.php:1760
 msgid "Made with ♥ by the Xylus Themes"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-common.php:1746
+#: includes/class-import-eventbrite-events-common.php:1766
 msgid "Free Plugins"
 msgstr ""
 
@@ -1152,7 +1156,7 @@ msgstr ""
 #: includes/class-import-eventbrite-events-list-table.php:80
 #: includes/class-import-eventbrite-events-list-table.php:241
 #: includes/class-import-eventbrite-events-list-table.php:576
-#: includes/class-import-eventbrite-events-list-table.php:714
+#: includes/class-import-eventbrite-events-list-table.php:715
 #: includes/iee-action-scheduler/action-scheduler/classes/ActionScheduler_ListTable.php:95
 msgid "Delete"
 msgstr ""
@@ -1212,7 +1216,7 @@ msgid "Import Event Status"
 msgstr ""
 
 #: includes/class-import-eventbrite-events-list-table.php:229
-#: includes/class-import-eventbrite-events-list-table.php:679
+#: includes/class-import-eventbrite-events-list-table.php:680
 msgid "Import Category"
 msgstr ""
 
@@ -1252,35 +1256,35 @@ msgstr ""
 msgid "The Private token you provided was invalid."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:655
+#: includes/class-import-eventbrite-events-list-table.php:656
 msgid "View Imported Events"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:680
+#: includes/class-import-eventbrite-events-list-table.php:681
 msgid "Import Date"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:681
+#: includes/class-import-eventbrite-events-list-table.php:682
 msgid "Import Stats"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:702
+#: includes/class-import-eventbrite-events-list-table.php:703
 msgid "Warning!! Are you sure to delete all these import history? Import history will be permanatly deleted."
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:705
+#: includes/class-import-eventbrite-events-list-table.php:706
 msgid "Clear Import History"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:854
+#: includes/class-import-eventbrite-events-list-table.php:855
 msgid "ID"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:855
+#: includes/class-import-eventbrite-events-list-table.php:856
 msgid "Title"
 msgstr ""
 
-#: includes/class-import-eventbrite-events-list-table.php:856
+#: includes/class-import-eventbrite-events-list-table.php:857
 msgid "Shortcode"
 msgstr ""
 
