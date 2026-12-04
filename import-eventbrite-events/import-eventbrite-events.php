@@ -3,7 +3,7 @@
  * Plugin Name:       Import Eventbrite Events
  * Plugin URI:        http://xylusthemes.com/plugins/import-eventbrite-events/
  * Description:       Import Eventbrite Events allows you to import Eventbrite (eventbrite.com) events into your WordPress site.
- * Version:           1.8.5
+ * Version:           1.8.6
  * Author:            Xylus Themes
  * Author URI:        https://xylusthemes.com
  * License:           GPL-2.0+
@@ -133,7 +133,7 @@ if ( ! class_exists( 'Import_Eventbrite_Events' ) ) :
 		 * @since 1.0.0
 		 */
 		public function __clone() {
-			_doing_it_wrong( __FUNCTION__, esc_html__( 'Cheatin&#8217; huh?', 'import-eventbrite-events' ), '1.8.5' );
+			_doing_it_wrong( __FUNCTION__, esc_html__( 'Cheatin&#8217; huh?', 'import-eventbrite-events' ), '1.8.6' );
 		}
 
 		/**
@@ -142,7 +142,7 @@ if ( ! class_exists( 'Import_Eventbrite_Events' ) ) :
 		 * @since 1.0.0
 		 */
 		public function __wakeup() {
-			_doing_it_wrong( __FUNCTION__, esc_html__( 'Cheatin&#8217; huh?', 'import-eventbrite-events' ), '1.8.5' );
+			_doing_it_wrong( __FUNCTION__, esc_html__( 'Cheatin&#8217; huh?', 'import-eventbrite-events' ), '1.8.6' );
 		}
 
 
@@ -157,7 +157,7 @@ if ( ! class_exists( 'Import_Eventbrite_Events' ) ) :
 
 			// Plugin version.
 			if ( ! defined( 'IEE_VERSION' ) ) {
-				define( 'IEE_VERSION', '1.8.5' );
+				define( 'IEE_VERSION', '1.8.6' );
 			}
 
 			// Minimum Pro plugin version.
@@ -310,17 +310,25 @@ if ( ! class_exists( 'Import_Eventbrite_Events' ) ) :
 		 * @return void
 		 */
 		public function iee_enqueue_script() {
-			// enqueue script here.
 			$js_dir = IEE_PLUGIN_URL . 'assets/js/';
-			wp_enqueue_script( 'iee-ajax-pagi', $js_dir . 'iee-ajax-pagi.js', array( 'jquery' ), IEE_VERSION, true );
-			
-			$iee_options = get_option( IEE_OPTIONS );
-			$live_check_enabled = isset($iee_options['live_sold_out_check']) ? $iee_options['live_sold_out_check'] : 'no';
+			wp_register_script( 'iee-ajax-pagi', $js_dir . 'iee-ajax-pagi.js', array( 'jquery' ), IEE_VERSION, true );
 
-			wp_localize_script( 'iee-ajax-pagi', 'iee_ajax', array(
-				'ajaxurl'            => admin_url( 'admin-ajax.php' ),
-				'live_check_enabled' => $live_check_enabled,
-			));
+			$iee_options        = (array) get_option( IEE_OPTIONS, array() );
+			$live_check_enabled = isset( $iee_options['live_sold_out_check'] ) ? $iee_options['live_sold_out_check'] : 'no';
+
+			wp_localize_script(
+				'iee-ajax-pagi',
+				'iee_ajax',
+				array(
+					'ajaxurl'            => admin_url( 'admin-ajax.php' ),
+					'nonce'              => wp_create_nonce( 'iee_ajax_nonce' ),
+					'live_check_enabled' => $live_check_enabled,
+				)
+			);
+
+			if ( 'yes' === $live_check_enabled || is_singular( 'eventbrite_events' ) || is_post_type_archive( 'eventbrite_events' ) ) {
+				wp_enqueue_script( 'iee-ajax-pagi' );
+			}
 		}
 
 	}
@@ -391,6 +399,8 @@ function iee_default_options() {
 		'direct_link'                     => 'no',
 		'deactive_ieevents'               => 'no',
 		'delete_ieedata'                  => 'no',
+		'delete_settings_on_uninstall'    => 'no',
+		'delete_events_on_uninstall'      => 'no',
 		'live_sold_out_check'             => 'no',
 		'live_sold_out_duration'          => '30',
 
